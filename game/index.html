@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Senja Cup: Street Soccer Stories — 8 teams, 4 modes, cup + penalties + free kicks</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="wrap">
+  <div id="hud">
+    <span class="team" id="homeName">SEN</span>
+    <span class="score" id="homeScore">0</span>
+    <span id="clock">00:00</span>
+    <span class="score" id="awayScore">0</span>
+    <span class="team" id="awayName">VOL</span>
+    <span id="half">1ST HALF</span>
+    <span id="modeLabel">Quick Match</span>
+  </div>
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="bar">
+    <span>WASD / Arrows move &nbsp;·&nbsp; SPACE pass (click pitch to aim it) &nbsp;·&nbsp; SHIFT / K shoot — hold to charge &nbsp;·&nbsp; J tackle / sprint &nbsp;·&nbsp; P pause &nbsp;·&nbsp; R restart &nbsp;·&nbsp; M mute &nbsp;·&nbsp; Esc menu</span>
+    <span id="stamWrap">Stamina <span id="stamina">100%</span></span>
+  </div>
+  <div id="msg"></div>
+  <div id="selftest" style="display:none"></div>
+</div>
+<script src="audio.js"></script>
+<script src="input.js"></script>
+<script src="pitch.js"></script>
+<script src="ball.js"></script>
+<script src="players.js"></script>
+<script src="crowd.js"></script>
+<script src="match.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

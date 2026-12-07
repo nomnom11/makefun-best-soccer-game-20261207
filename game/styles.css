@@ -1,0 +1,16 @@
+/* Senja Cup — styles.css: HUD, scoreboard, control bar. */
+body{margin:0;background:#070d1a;color:#eaf2ff;font-family:Arial,Helvetica,sans-serif}
+#wrap{width:1280px;margin:0 auto;text-align:center}
+#hud{display:flex;justify-content:center;gap:16px;align-items:center;
+  background:#101d33;padding:10px 0;font-size:26px;font-weight:bold;letter-spacing:1px}
+#hud .team{color:#ffd34d}
+#hud .score{background:#0a1526;border-radius:6px;padding:2px 14px;min-width:34px;display:inline-block}
+#clock{background:#ffb020;color:#1a1200;border-radius:6px;padding:2px 14px}
+#half{font-size:15px;color:#9fc3ff}
+#modeLabel{font-size:15px;color:#8fb0e0;font-weight:normal}
+#game{display:block;margin:0 auto;background:#1e7a3c}
+#bar{display:flex;justify-content:space-between;padding:9px 6px;color:#9fc3ff;font-size:14px}
+#stamWrap{color:#eaf2ff;white-space:nowrap}
+#stamina{color:#3fae4e;font-weight:bold}
+#msg{font-size:21px;font-weight:bold;color:#ffd34d;min-height:28px;padding:2px 0 8px}
+#selftest{font-size:12px;color:#9fc3ff;text-align:left;word-break:break-all;max-width:1280px;margin:0 auto}
